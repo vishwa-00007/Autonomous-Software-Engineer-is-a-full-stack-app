@@ -1,2 +1,27 @@
-# Autonomous-Software-Engineer-is-a-full-stack-app
-Autonomous Software Engineer is a full-stack app that turns natural-language requirements into software blueprints, including requirement analysis, workflow diagrams, database schema, REST API plans, and starter backend code through a modern React UI and FastAPI backend.
+# Autonomous Software Engineer
+
+A full-stack requirements-to-code workspace. The React client accepts a product brief and the FastAPI backend generates:
+
+- requirement analysis
+- Mermaid system flow
+- PostgreSQL schema
+- REST API blueprint
+- starter FastAPI router code
+
+## Run backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+## Run frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend expects the API at `http://127.0.0.1:8000`. Override it with `VITE_API_URL`.
